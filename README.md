@@ -241,7 +241,7 @@ Current state: **0 ERROR failures; 13 WARNINGs**, each one explained. Two design
 │   ├── kpis.sql              10 KPI views with written definitions
 │   ├── checks.sql            39 data-quality checks (ERROR / WARNING)
 │   ├── triggers.sql          audit trigger on order status changes
-│   └── practice_*.sql        SQL practice questions and tested solutions on this database
+│   └── practice_kpis*.sql    KPI practice queries with tested solutions (checked by test_kpis.py)
 ├── tests/                    test_clean.py · test_db_objects.py · test_kpis.py
 ├── docs/                     schema diagram + sample charts
 ├── reports/findings_memo.md  one-page findings for an operations manager
@@ -290,4 +290,4 @@ Current state: **0 ERROR failures; 13 WARNINGs**, each one explained. Two design
   seed and logged, so cleaning can be tested against a known answer). The ~3-hour manual baseline is an estimate.
 - **AI-assisted:** built with Claude Code (Anthropic's coding assistant) as a pair programmer. It drafted most of the Python and SQL;
   I directed the design and the key decisions, reviewed every change, and verified the results independently by re-running tests,
-  checking row counts and reconciling totals. I practiced the SQL myself on this database (30+ tested practice queries in `sql/practice_*`).
+  checking row counts and reconciling totals. I practiced the SQL myself on this database (30+ tested practice queries).

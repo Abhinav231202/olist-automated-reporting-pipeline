@@ -6,7 +6,7 @@ One function per table. Each takes a DataFrame read *as raw text* (see read_csv_
 and returns (clean_df, stats_dict). Works on both the raw reference tables in data/raw/
 and any monthly file in data/incoming/, data/holdback/ or data/archive/. It never writes to data/.
 
-Cleaning order (checklist A–J in PROJECT_GUIDE.md):
+Cleaning order (checklist A–J):
   A. standardize text, turn blanks / whitespace-only strings into real nulls
   B. fix types (dates, numbers); count values that were malformed
   C. drop exact duplicates, THEN key-based duplicates (two separate counts)
